@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        #f {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-left: 150px;
+            margin-right: 150px;
+            padding: 20px;
+            border: 5px solid black;
+            border-radius: 10px;
+        }
+        #submit {
+            margin-left:75px;
+            background-color: darkmagenta;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 align="center">Form</h1>
+    <div id="f">
+            <form id="form-section">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <br><br>
+                <label for="password" id="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your password">
+                <br><br>
+                <label for="age" id="age">Age:</label>
+                <input type="number" id="age" placeholder="Enter your age">
+                <br><br>
+                <label for="birthdate" id="birthdate">Date of Birth:</label>
+                <input type="date" id="birthdate" placeholder="Select your birthdate">
+                <br><br>
+                <input type="submit" value="Submit" id="submit">
+            </form>
+    </div>
+</body>
+
+</html>
